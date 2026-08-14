@@ -4,7 +4,7 @@
       "version": "1.0.0",
       "title": "User API"
     },
-    "host": "localhost:3000",
+    "host": "192.168.1.87:3000",
     "basePath": "/api",
     "tags": [
       {
