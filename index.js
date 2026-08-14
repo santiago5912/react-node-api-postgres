@@ -21,7 +21,10 @@ const port = process.env.PORT || 3000;
 app.use(express.json());
 
 // Middleware
-app.use(helmet());
+// Keep agent-cluster mode consistent for every response on this origin.
+app.use(helmet({
+  originAgentCluster: true,
+}));
 app.use(bodyParser.json());
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(trackRequests);
